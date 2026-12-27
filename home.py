@@ -4,6 +4,10 @@ def Home():
     st.Page('home.py')
     st.header('Home Page')
 
+    visual, charts = st.tabs(['Visuals', 'Charts'])
+    with visual:
+        st.subheader('Chart')
+
 pages = {
     "Home": {
         st.Page(Home)
@@ -17,3 +21,5 @@ pages = {
 
 pg = st.navigation(pages = pages, position = 'top')
 pg.run()
+
+
